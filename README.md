@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**chhayank-20/chhayank-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Chhayank**, a backend-focused full-stack developer.
 
-Here are some ideas to get you started:
+⚡ Tech Focus: Backend • Full-Stack • Docker • AI (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on backend systems, APIs, and Dockerized services
+- 🌱 Learning and experimenting with **AI / ML / Deep Learning** (foundational)
+- ⚙️ Experienced with **Node.js, MERN stack, PostgreSQL, Docker**
+- 🧠 Interested in system design, scalable architectures, and applied AI
+- 👯 Open to collaborating on backend, full-stack, or AI-adjacent projects
+- 💬 Ask me about backend development, REST APIs, Docker, or project architecture
+- 📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/chhayankpatel20/) | [GitHub](https://github.com/chhayank-20)
+
+> Detailed projects and visuals are available on the HTML page in this repository.
